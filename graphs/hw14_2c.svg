@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 669" width="540" height="669">
+  <rect width="540" height="669" fill="#fff"/>
+  <text x="275" y="16" text-anchor="middle" font-family="Arial" font-size="13" font-weight="bold">Функція c — базис {І, АБО, НІ}</text>
+  <text x="35" y="40" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold">x1</text>
+  <line x1="35" y1="45" x2="35" y2="287" stroke="#222" stroke-width="1.2"/>
+  <line x1="35" y1="61" x2="53" y2="61" stroke="#222" stroke-width="1.2"/>
+  <circle cx="35" cy="61" r="2.2" fill="#222"/>
+  <rect x="53" y="52" width="20" height="18" fill="#fff" stroke="#000" stroke-width="1.3"/>
+  <text x="63" y="65" text-anchor="middle" font-family="Arial" font-size="10" font-weight="bold">1</text>
+  <circle cx="63" cy="73" r="3" fill="#fff" stroke="#000" stroke-width="1.2"/>
+  <line x1="63" y1="76" x2="63" y2="287" stroke="#555" stroke-width="1.1" stroke-dasharray="3,2"/>
+  <text x="87" y="40" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold">x2</text>
+  <line x1="87" y1="45" x2="87" y2="287" stroke="#222" stroke-width="1.2"/>
+  <line x1="87" y1="61" x2="105" y2="61" stroke="#222" stroke-width="1.2"/>
+  <circle cx="87" cy="61" r="2.2" fill="#222"/>
+  <rect x="105" y="52" width="20" height="18" fill="#fff" stroke="#000" stroke-width="1.3"/>
+  <text x="115" y="65" text-anchor="middle" font-family="Arial" font-size="10" font-weight="bold">1</text>
+  <circle cx="115" cy="73" r="3" fill="#fff" stroke="#000" stroke-width="1.2"/>
+  <line x1="115" y1="76" x2="115" y2="287" stroke="#555" stroke-width="1.1" stroke-dasharray="3,2"/>
+  <text x="139" y="40" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold">x3</text>
+  <line x1="139" y1="45" x2="139" y2="287" stroke="#222" stroke-width="1.2"/>
+  <line x1="139" y1="61" x2="157" y2="61" stroke="#222" stroke-width="1.2"/>
+  <circle cx="139" cy="61" r="2.2" fill="#222"/>
+  <rect x="157" y="52" width="20" height="18" fill="#fff" stroke="#000" stroke-width="1.3"/>
+  <text x="167" y="65" text-anchor="middle" font-family="Arial" font-size="10" font-weight="bold">1</text>
+  <circle cx="167" cy="73" r="3" fill="#fff" stroke="#000" stroke-width="1.2"/>
+  <line x1="167" y1="76" x2="167" y2="287" stroke="#555" stroke-width="1.1" stroke-dasharray="3,2"/>
+  <text x="191" y="40" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold">x4</text>
+  <line x1="191" y1="45" x2="191" y2="287" stroke="#222" stroke-width="1.2"/>
+  <rect x="265" y="78" width="42" height="44" fill="#fff" stroke="#000" stroke-width="1.5"/>
+  <text x="286" y="105" text-anchor="middle" font-family="Arial" font-size="14" font-weight="bold">&amp;</text>
+  <line x1="63" y1="89" x2="265" y2="89" stroke="#111" stroke-width="1.2"/>
+  <circle cx="63" cy="89" r="2.3" fill="#111"/>
+  <line x1="87" y1="100" x2="265" y2="100" stroke="#111" stroke-width="1.2"/>
+  <circle cx="87" cy="100" r="2.3" fill="#111"/>
+  <line x1="191" y1="111" x2="265" y2="111" stroke="#111" stroke-width="1.2"/>
+  <circle cx="191" cy="111" r="2.3" fill="#111"/>
+  <polyline points="307,100 334.0,100 334.0,167 415,167" fill="none" stroke="#111" stroke-width="1.3"/>
+  <rect x="265" y="136" width="42" height="36" fill="#fff" stroke="#000" stroke-width="1.5"/>
+  <text x="286" y="159" text-anchor="middle" font-family="Arial" font-size="14" font-weight="bold">&amp;</text>
+  <line x1="35" y1="148" x2="265" y2="148" stroke="#111" stroke-width="1.2"/>
+  <circle cx="35" cy="148" r="2.3" fill="#111"/>
+  <line x1="115" y1="160" x2="265" y2="160" stroke="#111" stroke-width="1.2"/>
+  <circle cx="115" cy="160" r="2.3" fill="#111"/>
+  <polyline points="307,154 342.0,154 342.0,183 415,183" fill="none" stroke="#111" stroke-width="1.3"/>
+  <rect x="265" y="194" width="42" height="44" fill="#fff" stroke="#000" stroke-width="1.5"/>
+  <text x="286" y="221" text-anchor="middle" font-family="Arial" font-size="14" font-weight="bold">&amp;</text>
+  <line x1="35" y1="205" x2="265" y2="205" stroke="#111" stroke-width="1.2"/>
+  <circle cx="35" cy="205" r="2.3" fill="#111"/>
+  <line x1="167" y1="216" x2="265" y2="216" stroke="#111" stroke-width="1.2"/>
+  <circle cx="167" cy="216" r="2.3" fill="#111"/>
+  <line x1="191" y1="227" x2="265" y2="227" stroke="#111" stroke-width="1.2"/>
+  <circle cx="191" cy="227" r="2.3" fill="#111"/>
+  <polyline points="307,216 350.0,216 350.0,199 415,199" fill="none" stroke="#111" stroke-width="1.3"/>
+  <rect x="265" y="252" width="42" height="36" fill="#fff" stroke="#000" stroke-width="1.5"/>
+  <text x="286" y="275" text-anchor="middle" font-family="Arial" font-size="14" font-weight="bold">&amp;</text>
+  <line x1="115" y1="264" x2="265" y2="264" stroke="#111" stroke-width="1.2"/>
+  <circle cx="115" cy="264" r="2.3" fill="#111"/>
+  <line x1="139" y1="276" x2="265" y2="276" stroke="#111" stroke-width="1.2"/>
+  <circle cx="139" cy="276" r="2.3" fill="#111"/>
+  <polyline points="307,270 358.0,270 358.0,215 415,215" fill="none" stroke="#111" stroke-width="1.3"/>
+  <rect x="415" y="151" width="46" height="80" fill="#fff" stroke="#000" stroke-width="1.5"/>
+  <text x="438" y="196" text-anchor="middle" font-family="Arial" font-size="15" font-weight="bold">1</text>
+  <line x1="461" y1="191" x2="496" y2="191" stroke="#111" stroke-width="1.5"/>
+  <text x="505" y="196" font-family="Arial" font-size="14" font-weight="bold">f</text>
+  <text x="275" y="333" text-anchor="middle" font-family="Arial" font-size="13" font-weight="bold">Функція c — базис {І-НІ}</text>
+  <text x="35" y="357" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold">x1</text>
+  <line x1="35" y1="362" x2="35" y2="604" stroke="#222" stroke-width="1.2"/>
+  <line x1="35" y1="378" x2="53" y2="378" stroke="#222" stroke-width="1.2"/>
+  <circle cx="35" cy="378" r="2.2" fill="#222"/>
+  <rect x="53" y="369" width="20" height="18" fill="#fff" stroke="#000" stroke-width="1.3"/>
+  <text x="63" y="382" text-anchor="middle" font-family="Arial" font-size="10" font-weight="bold">&amp;</text>
+  <circle cx="63" cy="390" r="3" fill="#fff" stroke="#000" stroke-width="1.2"/>
+  <line x1="63" y1="393" x2="63" y2="604" stroke="#555" stroke-width="1.1" stroke-dasharray="3,2"/>
+  <text x="87" y="357" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold">x2</text>
+  <line x1="87" y1="362" x2="87" y2="604" stroke="#222" stroke-width="1.2"/>
+  <line x1="87" y1="378" x2="105" y2="378" stroke="#222" stroke-width="1.2"/>
+  <circle cx="87" cy="378" r="2.2" fill="#222"/>
+  <rect x="105" y="369" width="20" height="18" fill="#fff" stroke="#000" stroke-width="1.3"/>
+  <text x="115" y="382" text-anchor="middle" font-family="Arial" font-size="10" font-weight="bold">&amp;</text>
+  <circle cx="115" cy="390" r="3" fill="#fff" stroke="#000" stroke-width="1.2"/>
+  <line x1="115" y1="393" x2="115" y2="604" stroke="#555" stroke-width="1.1" stroke-dasharray="3,2"/>
+  <text x="139" y="357" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold">x3</text>
+  <line x1="139" y1="362" x2="139" y2="604" stroke="#222" stroke-width="1.2"/>
+  <line x1="139" y1="378" x2="157" y2="378" stroke="#222" stroke-width="1.2"/>
+  <circle cx="139" cy="378" r="2.2" fill="#222"/>
+  <rect x="157" y="369" width="20" height="18" fill="#fff" stroke="#000" stroke-width="1.3"/>
+  <text x="167" y="382" text-anchor="middle" font-family="Arial" font-size="10" font-weight="bold">&amp;</text>
+  <circle cx="167" cy="390" r="3" fill="#fff" stroke="#000" stroke-width="1.2"/>
+  <line x1="167" y1="393" x2="167" y2="604" stroke="#555" stroke-width="1.1" stroke-dasharray="3,2"/>
+  <text x="191" y="357" text-anchor="middle" font-family="Arial" font-size="12" font-weight="bold">x4</text>
+  <line x1="191" y1="362" x2="191" y2="604" stroke="#222" stroke-width="1.2"/>
+  <rect x="265" y="395" width="42" height="44" fill="#fff" stroke="#000" stroke-width="1.5"/>
+  <text x="286" y="422" text-anchor="middle" font-family="Arial" font-size="14" font-weight="bold">&amp;</text>
+  <circle cx="311" cy="417" r="4" fill="#fff" stroke="#000" stroke-width="1.4"/>
+  <line x1="63" y1="406" x2="265" y2="406" stroke="#111" stroke-width="1.2"/>
+  <circle cx="63" cy="406" r="2.3" fill="#111"/>
+  <line x1="87" y1="417" x2="265" y2="417" stroke="#111" stroke-width="1.2"/>
+  <circle cx="87" cy="417" r="2.3" fill="#111"/>
+  <line x1="191" y1="428" x2="265" y2="428" stroke="#111" stroke-width="1.2"/>
+  <circle cx="191" cy="428" r="2.3" fill="#111"/>
+  <polyline points="315,417 334.0,417 334.0,484 415,484" fill="none" stroke="#111" stroke-width="1.3"/>
+  <rect x="265" y="453" width="42" height="36" fill="#fff" stroke="#000" stroke-width="1.5"/>
+  <text x="286" y="476" text-anchor="middle" font-family="Arial" font-size="14" font-weight="bold">&amp;</text>
+  <circle cx="311" cy="471" r="4" fill="#fff" stroke="#000" stroke-width="1.4"/>
+  <line x1="35" y1="465" x2="265" y2="465" stroke="#111" stroke-width="1.2"/>
+  <circle cx="35" cy="465" r="2.3" fill="#111"/>
+  <line x1="115" y1="477" x2="265" y2="477" stroke="#111" stroke-width="1.2"/>
+  <circle cx="115" cy="477" r="2.3" fill="#111"/>
+  <polyline points="315,471 342.0,471 342.0,500 415,500" fill="none" stroke="#111" stroke-width="1.3"/>
+  <rect x="265" y="511" width="42" height="44" fill="#fff" stroke="#000" stroke-width="1.5"/>
+  <text x="286" y="538" text-anchor="middle" font-family="Arial" font-size="14" font-weight="bold">&amp;</text>
+  <circle cx="311" cy="533" r="4" fill="#fff" stroke="#000" stroke-width="1.4"/>
+  <line x1="35" y1="522" x2="265" y2="522" stroke="#111" stroke-width="1.2"/>
+  <circle cx="35" cy="522" r="2.3" fill="#111"/>
+  <line x1="167" y1="533" x2="265" y2="533" stroke="#111" stroke-width="1.2"/>
+  <circle cx="167" cy="533" r="2.3" fill="#111"/>
+  <line x1="191" y1="544" x2="265" y2="544" stroke="#111" stroke-width="1.2"/>
+  <circle cx="191" cy="544" r="2.3" fill="#111"/>
+  <polyline points="315,533 350.0,533 350.0,516 415,516" fill="none" stroke="#111" stroke-width="1.3"/>
+  <rect x="265" y="569" width="42" height="36" fill="#fff" stroke="#000" stroke-width="1.5"/>
+  <text x="286" y="592" text-anchor="middle" font-family="Arial" font-size="14" font-weight="bold">&amp;</text>
+  <circle cx="311" cy="587" r="4" fill="#fff" stroke="#000" stroke-width="1.4"/>
+  <line x1="115" y1="581" x2="265" y2="581" stroke="#111" stroke-width="1.2"/>
+  <circle cx="115" cy="581" r="2.3" fill="#111"/>
+  <line x1="139" y1="593" x2="265" y2="593" stroke="#111" stroke-width="1.2"/>
+  <circle cx="139" cy="593" r="2.3" fill="#111"/>
+  <polyline points="315,587 358.0,587 358.0,532 415,532" fill="none" stroke="#111" stroke-width="1.3"/>
+  <rect x="415" y="468" width="46" height="80" fill="#fff" stroke="#000" stroke-width="1.5"/>
+  <text x="438" y="513" text-anchor="middle" font-family="Arial" font-size="15" font-weight="bold">&amp;</text>
+  <circle cx="465" cy="508" r="4" fill="#fff" stroke="#000" stroke-width="1.4"/>
+  <line x1="469" y1="508" x2="504" y2="508" stroke="#111" stroke-width="1.5"/>
+  <text x="513" y="513" font-family="Arial" font-size="14" font-weight="bold">f</text>
+</svg>
